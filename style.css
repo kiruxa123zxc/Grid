@@ -1,0 +1,17 @@
+.content{
+display: grid;
+grid-template-columns: repeat(auto-fit, 200px) ;
+justify-content: center;
+gap: 16px  ;
+max-width: 1000px;
+margin: auto;
+
+}
+
+.item{
+    border: 1px solid black;
+  min-height: 100px;
+}
+
+
+
